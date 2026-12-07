@@ -1,0 +1,11 @@
+project: savantenvs/rest_rpc
+target: fuzz_client_response
+
+cmds:
+  - cmd: /mayhem/fuzz_client_response
+    libfuzzer: true
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_client_response/testsuite
